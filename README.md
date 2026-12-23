@@ -70,3 +70,7 @@ Then open `http://localhost:5000` in a browser, enter the room name, and click *
 |-----------|-------------|
 | forklift  | `depthai`, `livekit`, `livekit-api` |
 | operator  | `Flask`, `flask-cors`, `livekit-api` |
+
+---
+
+Built by [Steve Johnson](https://steve-johnson.dev) — technical partner for AI-native products.
